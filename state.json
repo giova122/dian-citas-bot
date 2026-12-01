@@ -1,9 +1,9 @@
 {
   "avisados": [],
   "fallos": 0,
-  "ultima_revision": "2026-12-01 15:30:23",
-  "ultimo_error": "ValidadorValidar devolvio HTTP 403",
+  "ultima_revision": "2026-12-01 15:35:24",
+  "ultimo_error": null,
   "aviso_fallo_enviado": false,
-  "bloqueos": 1,
+  "bloqueos": 0,
   "ultimo_plan": "MEDIA"
 }
