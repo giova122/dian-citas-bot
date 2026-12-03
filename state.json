@@ -1,9 +1,9 @@
 {
   "avisados": [],
   "fallos": 0,
-  "ultima_revision": "2026-12-03 07:41:24",
+  "ultima_revision": "2026-12-03 08:00:28",
   "ultimo_error": null,
   "aviso_fallo_enviado": false,
   "bloqueos": 0,
-  "ultimo_plan": "BAJA"
+  "ultimo_plan": "NORMAL"
 }
