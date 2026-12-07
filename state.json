@@ -1,8 +1,8 @@
 {
   "avisados": [],
-  "fallos": 5,
-  "ultima_revision": "2026-12-07 10:51:24",
-  "ultimo_error": "HTTPSConnectionPool(host='agendamiento.dian.gov.co', port=443): Read timed out. (read timeout=30)",
+  "fallos": 0,
+  "ultima_revision": "2026-12-07 11:00:57",
+  "ultimo_error": null,
   "aviso_fallo_enviado": false,
   "bloqueos": 0,
   "ultimo_plan": "NORMAL"
