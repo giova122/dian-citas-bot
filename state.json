@@ -1,9 +1,9 @@
 {
   "avisados": [],
   "fallos": 0,
-  "ultima_revision": "2026-12-14 21:30:15",
+  "ultima_revision": "2026-12-14 22:00:21",
   "ultimo_error": "GET / devolvio HTTP 403",
   "aviso_fallo_enviado": false,
-  "bloqueos": 3,
+  "bloqueos": 4,
   "ultimo_plan": "MINIMA"
 }
