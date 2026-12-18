@@ -1,7 +1,7 @@
 {
   "avisados": [],
-  "fallos": 8,
-  "ultima_revision": "2026-12-18 18:40:20",
+  "fallos": 9,
+  "ultima_revision": "2026-12-18 18:45:19",
   "ultimo_error": "HTTPSConnectionPool(host='agendamiento.dian.gov.co', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'agendamiento.dian.gov.co'. (_ssl.c:1011)\")))",
   "aviso_fallo_enviado": true,
   "bloqueos": 538,
