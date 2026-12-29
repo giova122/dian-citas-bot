@@ -1,7 +1,7 @@
 {
   "avisados": [],
-  "fallos": 1002,
-  "ultima_revision": "2026-12-29 10:30:37",
+  "fallos": 1003,
+  "ultima_revision": "2026-12-29 10:35:29",
   "ultimo_error": "No se encontro el token anticsrf en el HTML",
   "aviso_fallo_enviado": true,
   "bloqueos": 538,
